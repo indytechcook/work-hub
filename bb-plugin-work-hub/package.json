@@ -46,7 +46,7 @@
     "clsx": "^2.1.1",
     "cron-parser": "^5.5.0",
     "esbuild": "0.28.2",
-    "hono": "^4.11.9",
+    "hono": "^4.13.28",
     "jsdom": "^31.0.1",
     "sonner": "^1.7.4",
     "tailwind-merge": "^3.7.0",
